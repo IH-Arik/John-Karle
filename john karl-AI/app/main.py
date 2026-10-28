@@ -18,6 +18,8 @@ from app.services.memory_quote_store import MemoryQuoteStore
 from app.services.safety import PromptSafetyService
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     settings = get_settings()
